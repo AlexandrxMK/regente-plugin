@@ -1,0 +1,290 @@
+{
+  "_leia": "Perfil = quem faz cada papel (modelo + effort). 'sessao' é a própria conversa do Claude Code: o modelo dela é o do /model, a skill só confere e avisa. implementador = 'sessao' quer dizer que a sessão implementa sozinha (sem subagente). paralelo_max limita quantos subagentes rodam ao mesmo tempo, para não estourar o limite de 5h.",
+  "padrao": "padrao",
+  "papeis": [
+    "sessao",
+    "implementador",
+    "revisor",
+    "testador",
+    "varredor",
+    "verificador"
+  ],
+  "perfis": {
+    "ultra-economico": {
+      "numero": 1,
+      "nome": "Ultra econômico",
+      "resumo": "Sonnet planeja e revisa; Haiku implementa, testa e varre.",
+      "sessao": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "implementador": {
+        "modelo": "haiku",
+        "effort": "medium"
+      },
+      "revisor": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium",
+        "quantos": 1
+      },
+      "varredor": {
+        "modelo": "haiku",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "paralelo_max": 2
+    },
+    "economico": {
+      "numero": 2,
+      "nome": "Econômico",
+      "resumo": "Opus planeja e revisa; Haiku implementa, testa e varre.",
+      "sessao": {
+        "modelo": "opus",
+        "effort": "medium"
+      },
+      "implementador": {
+        "modelo": "haiku",
+        "effort": "medium"
+      },
+      "revisor": {
+        "modelo": "opus",
+        "effort": "medium"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium",
+        "quantos": 1
+      },
+      "varredor": {
+        "modelo": "haiku",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "opus",
+        "effort": "medium"
+      },
+      "paralelo_max": 2
+    },
+    "intermediario": {
+      "numero": 3,
+      "nome": "Intermediário",
+      "resumo": "Opus planeja e revisa; Sonnet implementa e varre; Haiku testa.",
+      "sessao": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "implementador": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "revisor": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium",
+        "quantos": 1
+      },
+      "varredor": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "paralelo_max": 3
+    },
+    "padrao": {
+      "numero": 4,
+      "nome": "Padrão",
+      "resumo": "Como você já trabalha: Opus alto faz tudo; revisor Opus separado; Haiku testa.",
+      "sessao": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "implementador": "sessao",
+      "revisor": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium",
+        "quantos": 1
+      },
+      "varredor": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "paralelo_max": 3
+    },
+    "multi": {
+      "numero": 5,
+      "nome": "Multi",
+      "resumo": "Opus alto em três instâncias separadas (planeja / implementa / revisa); vários Haiku testam em paralelo.",
+      "sessao": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "implementador": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "revisor": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium",
+        "quantos": 3
+      },
+      "varredor": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "paralelo_max": 4
+    },
+    "ultra": {
+      "numero": 6,
+      "nome": "Ultra",
+      "resumo": "Fable planeja e revisa; Opus implementa; Haiku testa. O mais caro.",
+      "sessao": {
+        "modelo": "fable",
+        "effort": "high"
+      },
+      "implementador": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "revisor": {
+        "modelo": "fable",
+        "effort": "high"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium",
+        "quantos": 1
+      },
+      "varredor": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "fable",
+        "effort": "high"
+      },
+      "paralelo_max": 3
+    },
+    "revisao-forte": {
+      "numero": 7,
+      "nome": "Revisão forte",
+      "resumo": "Opus alto planeja e implementa; Fable revisa; Haiku testa.",
+      "sessao": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "implementador": "sessao",
+      "revisor": {
+        "modelo": "fable",
+        "effort": "high"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium",
+        "quantos": 1
+      },
+      "varredor": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "fable",
+        "effort": "high"
+      },
+      "paralelo_max": 3
+    },
+    "rapido": {
+      "numero": 8,
+      "nome": "Rápido",
+      "resumo": "Sonnet médio faz tudo; revisor Sonnet separado; Haiku testa.",
+      "sessao": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "implementador": "sessao",
+      "revisor": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium",
+        "quantos": 1
+      },
+      "varredor": {
+        "modelo": "haiku",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "paralelo_max": 3
+    },
+    "misto": {
+      "numero": 9,
+      "nome": "Misto",
+      "resumo": "Você escolhe modelo e effort de cada papel (regente.py misto ...). Sem escolha, usa estes valores.",
+      "sessao": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "implementador": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "revisor": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium",
+        "quantos": 1
+      },
+      "varredor": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "paralelo_max": 3
+    }
+  },
+  "piso_por_modo": {
+    "_leia": "Modelo mínimo de um papel num modo, medido no bench (29/11/2026): no modo melhorias o varredor Haiku perdeu a 'função longa' em 3 de 3 execuções; Sonnet achou 5/5.",
+    "melhorias": {
+      "varredor": "sonnet"
+    }
+  }
+}

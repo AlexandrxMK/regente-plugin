@@ -1,0 +1,11 @@
+{
+  "name": "regente",
+  "owner": { "name": "AlexandrxMK" },
+  "plugins": [
+    {
+      "name": "regente",
+      "source": "./",
+      "description": "Time de agentes do Claude por modo e perfil."
+    }
+  ]
+}
