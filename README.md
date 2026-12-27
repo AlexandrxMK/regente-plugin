@@ -3,7 +3,7 @@
 Plugin do Claude Code que monta um time de agentes do próprio Claude (Fable, Opus, Sonnet, Haiku).
 Você escolhe **o que** o time faz (o **modo**) e **quem** faz cada papel (o **perfil**).
 
-> **Beta (0.1).** Até agora foi medido só num bench com projetos sintéticos (até 4.200 linhas), não em
+> **Beta (0.1.1).** Até agora foi medido só num bench com projetos sintéticos (até 4.200 linhas), não em
 > uso real de outras pessoas. Os perfis com Fable (`ultra`, `revisao-forte`) exigem créditos de uso e
 > quase não foram medidos. Relatos de problema e sugestões são bem-vindos nas issues.
 
@@ -38,6 +38,21 @@ Nas varreduras, um verificador tenta **derrubar** cada achado, e só os confirma
 (`.regente/runs/<id>/relatorio.md`, fora do git). Você aprova os IDs (`SEG-001`…) e o modo
 Implementação corrige só esses.
 
+```mermaid
+flowchart LR
+    V["Varredores<br/>leem o código em lotes"] --> C["Candidatos<br/>a achados"]
+    C --> X{"Verificador<br/>tenta derrubar<br/>cada um"}
+    X -- refutado --> D["Descartado"]
+    X -- confirmado --> R["Relatório<br/>SEG-001, BUG-002…"]
+    R --> A(["Você aprova<br/>os IDs"])
+    A --> P["Implementação:<br/>planeja e implementa"]
+    P --> RV["Revisor separado"]
+    RV -- ajustes --> P
+    RV -- ok --> T["Testadores"]
+    T --> E(["Entrega<br/>sem commit"])
+```
+Nenhum agente altera código antes da sua aprovação; commit, push e deploy continuam com você.
+
 ## Perfis
 | Perfil | Quando usar |
 | --- | --- |
@@ -51,8 +66,20 @@ Implementação corrige só esses.
 | `rapido` | coisa pequena e urgente; tudo Sonnet |
 | `misto` | você monta papel a papel |
 
-Num projeto difícil de teste (4.200 linhas), o `padrao` teve a melhor nota de qualidade por ~US$ 2
-por feature; os perfis baratos acharam quase tudo nas varreduras por bem menos.
+### Custo × qualidade na implementação
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/custo-qualidade-escuro.svg">
+  <img alt="Custo por feature versus nota do juiz cego: padrao 9 por US$ 2,16; ultra 9 por US$ 10,08; multi 8 por US$ 2,75; intermediario 8 por US$ 3,04; ultra-economico 7 por US$ 0,67" src="assets/custo-qualidade-claro.svg">
+</picture>
+
+Mesma feature num projeto de teste difícil (4.200 linhas): todos os perfis passaram em 100% dos testes
+ocultos, então a nota é de um juiz cego (Opus) sobre o que os testes não pegam (concorrência, dinheiro,
+fuso, mensagens de erro, testes escritos). O `padrao` empata com o `ultra` por um quinto do custo.
+Nas varreduras, os perfis baratos acharam quase tudo por bem menos.
+
+<sub>Projeto sintético, uma execução por perfil. `padrao`, `multi` e `ultra` foram medidos antes das listas de
+verificação do revisor; `intermediario` e `ultra-economico`, depois (os círculos vazados mostram a nota de antes).
+Custo = equivalente de API informado pelo Claude Code.</sub>
 
 ## O que ele nunca faz sozinho
 Commit, push, deploy ou qualquer coisa fora da sua máquina; ler `.env`, chaves ou credenciais;

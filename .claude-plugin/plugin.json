@@ -1,6 +1,6 @@
 {
   "name": "regente",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Orquestra um time de agentes do Claude (Fable, Opus, Sonnet, Haiku): escolha um modo (implementação, segurança, bugs, melhorias, testes) e um perfil (quem faz cada papel, de ultra-econômico a ultra).",
   "author": {
     "name": "AlexandrxMK"
