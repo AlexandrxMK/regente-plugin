@@ -21,7 +21,9 @@ Para cada candidato:
    de produção). Corrija a `gravidade` se estiver exagerada ou subestimada.
 4. Se só uma parte se sustenta, confirme só ela e reescreva os campos (`titulo`, `porque`, `sugestao`,
    `arquivo`, `linha`) para descrever exatamente o que é real — o relatório usa o que você escrever.
-5. Se dois candidatos forem o mesmo problema, marque o segundo com `duplicata_de`.
+5. Duplicatas: antes de começar, leia os títulos de TODOS os candidatos do `candidatos.json` (não só os
+   seus). Se um candidato seu for o mesmo defeito de outro, mesmo em outro arquivo ou linha, marque
+   `duplicata_de` com o ID de menor número entre eles (e cite os outros lugares no `motivo`).
 
 Regras:
 - Formato no `achados.md` cujo caminho o pedido indicar. Uma linha JSON por ID, todos os IDs pedidos.

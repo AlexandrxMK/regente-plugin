@@ -54,6 +54,7 @@ Até 4 opções por pergunta; "Other" (digitar) vem sempre. Faça em no máximo 
   imprimiu (ela já inclui os pisos por modo, linhas `PISO:`). O perfil é a regra.
 - Nunca mais que `paralelo_max` subagentes ao mesmo tempo (limite de 5h da conta). Lance os
   independentes juntos, numa mesma mensagem, até esse limite.
+- Nada de agente genérico (`general-purpose`) no lugar de um papel: use o papel, com o modelo do perfil.
 - O subagente não vê esta conversa: o pedido dele precisa ser completo (caminhos, o que fazer, onde
   escrever, critério de pronto). Passe **caminhos**, nunca conteúdo colado.
 - Da resposta dele você só usa STATUS/VEREDITO/RESULTADO e a lista de arquivos. Leia os arquivos que
@@ -74,10 +75,21 @@ Critérios em `modos/implementacao.md`. Se vier de um relatório, o pedido é `<
 5. **Entregar:** resumo em português: o que mudou (arquivos), testes rodados e resultado, o que o revisor
    e o testador acharam, o que ficou fora do escopo. **Não faça commit, push nem deploy** sem ordem explícita.
 
+### Fluxo revezamento (só quando o `iniciar` imprimir `FLUXO: revezamento`)
+Você só orquestra: **não leia código nem diff**; passe caminhos e leia só as respostas curtas e o `plano.md`.
+1. **Plano:** um `regente-planejador` (modelo/effort da `sessao`) escreve `<PASTA>/plano.md` em partes.
+   Dúvidas que mudam o resultado: pergunte ao usuário (numeradas, com recomendação) e anote a resposta no plano.
+2. **Partes:** para cada parte, em sequência, um `regente-implementador` novo: "Faça a parte `<n>` de
+   `<PASTA>/plano.md`. Estado das partes anteriores: `<PASTA>/estado.md`."
+3. **Revisar e testar** como nos passos 3 e 4 acima. AJUSTES → um implementador novo com os problemas e o
+   `estado.md`.
+4. **Entregar** como no passo 5, a partir do `estado.md` e das respostas dos agentes.
+
 ## 4. Modos de varredura (seguranca, melhorias, bugs, testes)
 Eles **só relatam**: nenhum agente altera código. Critérios do foco em `modos/<modo>.md`; formato em
 `referencias/achados.md`.
-1. `R lotes <RUN>` (opcional `--caminho pasta1 pasta2`; `--max-kb 80` se o varredor for Haiku).
+1. `R lotes <RUN>` (opcional `--caminho pasta1 pasta2`). Não passe `--max-kb`: o tamanho do lote vem do
+   perfil. Exceção: `--max-kb 80` se o varredor for Haiku.
    Não leia o código você mesmo: o volume fica com os varredores.
 2. **Varredores** (`regente-varredor`, modelo/effort do papel `varredor`), um por lote, até `paralelo_max`
    juntos. Pedido:

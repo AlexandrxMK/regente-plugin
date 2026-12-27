@@ -62,23 +62,24 @@ Nenhum agente altera código antes da sua aprovação; commit, push e deploy con
 | `padrao` | Opus alto implementa, outro Opus revisa, Haiku testa (o recomendado) |
 | `multi` | feature grande; três Opus separados e vários testadores em paralelo |
 | `ultra` | o crítico de verdade; Fable planeja e revisa (exige créditos de uso do Fable) |
+| `revezamento` | experimental: demanda grande em sessão longa; a conversa só orquestra e cada parte roda num agente de contexto limpo |
 | `revisao-forte` | como o `padrao`, com revisão Fable (exige créditos de uso do Fable) |
 | `rapido` | coisa pequena e urgente; tudo Sonnet |
 | `misto` | você monta papel a papel |
 
-### Custo × qualidade na implementação
+### Comparativo dos perfis
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/custo-qualidade-escuro.svg">
-  <img alt="Custo por feature versus nota do juiz cego: padrao 9 por US$ 2,16; ultra 9 por US$ 10,08; multi 8 por US$ 2,75; intermediario 8 por US$ 3,04; ultra-economico 7 por US$ 0,67" src="assets/custo-qualidade-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/comparativo-escuro.svg">
+  <img alt="Comparativo por modo. Segurança (de 6): ultra-economico 5, economico 5, intermediario 6, padrao 6, ultra 5. Bugs (de 8): ultra-economico 7, os outros 6. Melhorias (de 6): ultra-economico, economico e intermediario 6. Testes (de 11): ultra-economico 10, economico 10, intermediario 9, padrao 10. Implementação, nota do juiz de 10: ultra-economico 7, intermediario 8, multi 8, padrao 9 por US$ 2,16, ultra 9 por US$ 10,08." src="assets/comparativo-claro.svg">
 </picture>
 
-Mesma feature num projeto de teste difícil (4.200 linhas): todos os perfis passaram em 100% dos testes
-ocultos, então a nota é de um juiz cego (Opus) sobre o que os testes não pegam (concorrência, dinheiro,
-fuso, mensagens de erro, testes escritos). O `padrao` empata com o `ultra` por um quinto do custo.
-Nas varreduras, os perfis baratos acharam quase tudo por bem menos.
+Cada barra é uma execução no bench, com o custo embaixo. Nas varreduras, todos os perfis acharam quase
+tudo, e os baratos custaram bem menos. Na implementação, todos passaram em 100% dos testes ocultos, então
+a nota é de um juiz cego (Opus) sobre o que os testes não pegam (concorrência, dinheiro, fuso, mensagens
+de erro); ali o `padrao` empata com o `ultra` por um quinto do custo.
 
-<sub>Projeto sintético, uma execução por perfil. `padrao`, `multi` e `ultra` foram medidos antes das listas de
-verificação do revisor; `intermediario` e `ultra-economico`, depois (os círculos vazados mostram a nota de antes).
+<sub>Projetos sintéticos (4.200 linhas; Testes num projeto próprio), uma execução por perfil: diferença de
+1 item pode ser acaso. "Não medido" = a execução não rodou (limite de uso ou falta de créditos do Fable).
 Custo = equivalente de API informado pelo Claude Code.</sub>
 
 ## O que ele nunca faz sozinho

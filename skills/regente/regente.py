@@ -224,6 +224,8 @@ def cmd_iniciar(a):
     for papel in PERFIS["papeis"]:
         print(f"  {papel:<14} {fmt_papel(p[papel])}")
     print(f"  {'paralelo_max':<14} {p['paralelo_max']}")
+    if p.get("fluxo") == "revezamento" and run["tipo"] == "implementacao":
+        print("FLUXO: revezamento — a sessão não lê código: siga a seção 'Fluxo revezamento' do SKILL.md.")
     for av in avisos:
         print(f"PISO: {av}")
     if run["git"]["status"]:
@@ -267,6 +269,8 @@ def cmd_lotes(a):
     arquivos = listar_arquivos(raiz, a.caminho)
     if not arquivos:
         sair("nenhum arquivo de código encontrado")
+    if a.max_kb is None:  # sem --max-kb: o perfil pode fixar o tamanho do lote (lote_kb); senão, 120
+        a.max_kb = int(run["perfil"].get("lote_kb", 120))
     limite = a.max_kb * 1024
     lotes, atual, tam = [], [], 0
     for c, t in arquivos:  # ordem alfabética mantém pastas juntas
@@ -541,7 +545,7 @@ def main(argv=None):
     s.set_defaults(f=cmd_misto)
     s = sub.add_parser("iniciar"); s.add_argument("--modo", required=True); s.add_argument("--perfil")
     s.add_argument("--pedido"); s.set_defaults(f=cmd_iniciar)
-    s = sub.add_parser("lotes"); s.add_argument("id"); s.add_argument("--max-kb", type=int, default=120)
+    s = sub.add_parser("lotes"); s.add_argument("id"); s.add_argument("--max-kb", type=int, default=None)
     s.add_argument("--caminho", nargs="+"); s.set_defaults(f=cmd_lotes)
     s = sub.add_parser("juntar"); s.add_argument("id"); s.set_defaults(f=cmd_juntar)
     s = sub.add_parser("relatorio"); s.add_argument("id"); s.set_defaults(f=cmd_relatorio)

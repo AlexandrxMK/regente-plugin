@@ -20,6 +20,8 @@ Regras:
 - Bash só para rodar os testes e o projeto localmente. Nada de `git commit/push`, deploy, instalar
   pacotes ou acessar rede externa. Nunca use dado real de cliente nem segredo em teste.
 - Se faltar informação para fazer certo, pare e diga o que falta (não suponha regra de negócio).
+- Se o pedido indicar um `estado.md`, leia-o antes de começar (é o que as partes anteriores fizeram) e, ao
+  terminar, acrescente ao fim dele: parte, o que mudou, arquivos, testes rodados, pendências.
 
 Resposta final (curta):
 STATUS: OK | BLOCKED | NEEDS_CONTEXT

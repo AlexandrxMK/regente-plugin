@@ -279,6 +279,37 @@
         "effort": "high"
       },
       "paralelo_max": 3
+    },
+    "revezamento": {
+      "numero": 10,
+      "nome": "Revezamento",
+      "resumo": "Experimental: a sessão só orquestra; plano, implementação em partes, revisão e testes rodam em subagentes de contexto limpo, passando o estado por arquivo.",
+      "fluxo": "revezamento",
+      "sessao": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "implementador": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "revisor": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "testador": {
+        "modelo": "haiku",
+        "effort": "medium"
+      },
+      "varredor": {
+        "modelo": "sonnet",
+        "effort": "medium"
+      },
+      "verificador": {
+        "modelo": "opus",
+        "effort": "high"
+      },
+      "paralelo_max": 3
     }
   },
   "piso_por_modo": {

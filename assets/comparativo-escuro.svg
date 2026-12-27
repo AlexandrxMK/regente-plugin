@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 932 316" width="932" height="316" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Comparativo dos perfis do Regente por modo: resultado e custo de cada execução">
+<text x="106" y="86.0" text-anchor="end" font-size="13" font-weight="400" fill="#f0f6fc">ultra-economico</text>
+<text x="106" y="126.0" text-anchor="end" font-size="13" font-weight="400" fill="#f0f6fc">economico</text>
+<text x="106" y="166.0" text-anchor="end" font-size="13" font-weight="400" fill="#f0f6fc">intermediario</text>
+<text x="106" y="206.0" text-anchor="end" font-size="13" font-weight="600" fill="#4493f8">padrao</text>
+<text x="106" y="246.0" text-anchor="end" font-size="13" font-weight="400" fill="#f0f6fc">multi</text>
+<text x="106" y="286.0" text-anchor="end" font-size="13" font-weight="400" fill="#f0f6fc">ultra</text>
+<text x="118" y="22" font-size="14" font-weight="600" fill="#f0f6fc">Segurança</text>
+<text x="118" y="40" font-size="11" fill="#9198a1">falhas achadas de 6</text>
+<rect x="118" y="73.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="118" y="73.0" width="68.3" height="10" rx="2" fill="#7d8590"/>
+<text x="208" y="82.5" font-size="13" font-weight="600" fill="#f0f6fc">5</text>
+<text x="118" y="97.0" font-size="11" fill="#9198a1">US$ 0,89</text>
+<rect x="118" y="113.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="118" y="113.0" width="68.3" height="10" rx="2" fill="#7d8590"/>
+<text x="208" y="122.5" font-size="13" font-weight="600" fill="#f0f6fc">5</text>
+<text x="118" y="137.0" font-size="11" fill="#9198a1">US$ 1,35</text>
+<rect x="118" y="153.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="118" y="153.0" width="82.0" height="10" rx="2" fill="#7d8590"/>
+<text x="208" y="162.5" font-size="13" font-weight="600" fill="#f0f6fc">6</text>
+<text x="118" y="177.0" font-size="11" fill="#9198a1">US$ 1,60</text>
+<rect x="118" y="193.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="118" y="193.0" width="82.0" height="10" rx="2" fill="#4493f8"/>
+<text x="208" y="202.5" font-size="13" font-weight="600" fill="#f0f6fc">6</text>
+<text x="118" y="217.0" font-size="11" fill="#9198a1">US$ 2,47</text>
+<text x="118" y="246.0" font-size="12" fill="#9198a1">não medido</text>
+<rect x="118" y="273.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="118" y="273.0" width="68.3" height="10" rx="2" fill="#7d8590"/>
+<text x="208" y="282.5" font-size="13" font-weight="600" fill="#f0f6fc">5</text>
+<text x="118" y="297.0" font-size="11" fill="#9198a1">US$ 3,54</text>
+<text x="282" y="22" font-size="14" font-weight="600" fill="#f0f6fc">Bugs</text>
+<text x="282" y="40" font-size="11" fill="#9198a1">bugs achados de 8</text>
+<rect x="282" y="73.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="282" y="73.0" width="71.8" height="10" rx="2" fill="#7d8590"/>
+<text x="372" y="82.5" font-size="13" font-weight="600" fill="#f0f6fc">7</text>
+<text x="282" y="97.0" font-size="11" fill="#9198a1">US$ 1,21</text>
+<rect x="282" y="113.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="282" y="113.0" width="61.5" height="10" rx="2" fill="#7d8590"/>
+<text x="372" y="122.5" font-size="13" font-weight="600" fill="#f0f6fc">6</text>
+<text x="282" y="137.0" font-size="11" fill="#9198a1">US$ 1,88</text>
+<rect x="282" y="153.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="282" y="153.0" width="61.5" height="10" rx="2" fill="#7d8590"/>
+<text x="372" y="162.5" font-size="13" font-weight="600" fill="#f0f6fc">6</text>
+<text x="282" y="177.0" font-size="11" fill="#9198a1">US$ 2,83</text>
+<rect x="282" y="193.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="282" y="193.0" width="61.5" height="10" rx="2" fill="#4493f8"/>
+<text x="372" y="202.5" font-size="13" font-weight="600" fill="#f0f6fc">6</text>
+<text x="282" y="217.0" font-size="11" fill="#9198a1">US$ 3,02</text>
+<text x="282" y="246.0" font-size="12" fill="#9198a1">não medido</text>
+<text x="282" y="286.0" font-size="12" fill="#9198a1">não medido</text>
+<text x="446" y="22" font-size="14" font-weight="600" fill="#f0f6fc">Melhorias</text>
+<text x="446" y="40" font-size="11" fill="#9198a1">achadas de 6</text>
+<rect x="446" y="73.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="446" y="73.0" width="82.0" height="10" rx="2" fill="#7d8590"/>
+<text x="536" y="82.5" font-size="13" font-weight="600" fill="#f0f6fc">6</text>
+<text x="446" y="97.0" font-size="11" fill="#9198a1">US$ 1,61</text>
+<rect x="446" y="113.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="446" y="113.0" width="82.0" height="10" rx="2" fill="#7d8590"/>
+<text x="536" y="122.5" font-size="13" font-weight="600" fill="#f0f6fc">6</text>
+<text x="446" y="137.0" font-size="11" fill="#9198a1">US$ 2,30</text>
+<rect x="446" y="153.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="446" y="153.0" width="82.0" height="10" rx="2" fill="#7d8590"/>
+<text x="536" y="162.5" font-size="13" font-weight="600" fill="#f0f6fc">6</text>
+<text x="446" y="177.0" font-size="11" fill="#9198a1">US$ 3,60</text>
+<text x="446" y="206.0" font-size="12" fill="#9198a1">não medido</text>
+<text x="446" y="246.0" font-size="12" fill="#9198a1">não medido</text>
+<text x="446" y="286.0" font-size="12" fill="#9198a1">não medido</text>
+<text x="610" y="22" font-size="14" font-weight="600" fill="#f0f6fc">Testes</text>
+<text x="610" y="40" font-size="11" fill="#9198a1">lacunas achadas de 11</text>
+<rect x="610" y="73.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="610" y="73.0" width="74.5" height="10" rx="2" fill="#7d8590"/>
+<text x="700" y="82.5" font-size="13" font-weight="600" fill="#f0f6fc">10</text>
+<text x="610" y="97.0" font-size="11" fill="#9198a1">US$ 0,66</text>
+<rect x="610" y="113.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="610" y="113.0" width="74.5" height="10" rx="2" fill="#7d8590"/>
+<text x="700" y="122.5" font-size="13" font-weight="600" fill="#f0f6fc">10</text>
+<text x="610" y="137.0" font-size="11" fill="#9198a1">US$ 1,24</text>
+<rect x="610" y="153.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="610" y="153.0" width="67.1" height="10" rx="2" fill="#7d8590"/>
+<text x="700" y="162.5" font-size="13" font-weight="600" fill="#f0f6fc">9</text>
+<text x="610" y="177.0" font-size="11" fill="#9198a1">US$ 1,73</text>
+<rect x="610" y="193.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="610" y="193.0" width="74.5" height="10" rx="2" fill="#4493f8"/>
+<text x="700" y="202.5" font-size="13" font-weight="600" fill="#f0f6fc">10</text>
+<text x="610" y="217.0" font-size="11" fill="#9198a1">US$ 1,92</text>
+<text x="610" y="246.0" font-size="12" fill="#9198a1">não medido</text>
+<text x="610" y="286.0" font-size="12" fill="#9198a1">não medido</text>
+<text x="774" y="22" font-size="14" font-weight="600" fill="#f0f6fc">Implementação</text>
+<text x="774" y="40" font-size="11" fill="#9198a1">nota do juiz cego, de 10</text>
+<rect x="774" y="73.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="774" y="73.0" width="57.4" height="10" rx="2" fill="#7d8590"/>
+<text x="864" y="82.5" font-size="13" font-weight="600" fill="#f0f6fc">7</text>
+<text x="774" y="97.0" font-size="11" fill="#9198a1">US$ 0,67</text>
+<text x="774" y="126.0" font-size="12" fill="#9198a1">não medido</text>
+<rect x="774" y="153.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="774" y="153.0" width="65.6" height="10" rx="2" fill="#7d8590"/>
+<text x="864" y="162.5" font-size="13" font-weight="600" fill="#f0f6fc">8</text>
+<text x="774" y="177.0" font-size="11" fill="#9198a1">US$ 3,04</text>
+<rect x="774" y="193.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="774" y="193.0" width="73.8" height="10" rx="2" fill="#4493f8"/>
+<text x="864" y="202.5" font-size="13" font-weight="600" fill="#f0f6fc">9</text>
+<text x="774" y="217.0" font-size="11" fill="#9198a1">US$ 2,16</text>
+<rect x="774" y="233.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="774" y="233.0" width="65.6" height="10" rx="2" fill="#7d8590"/>
+<text x="864" y="242.5" font-size="13" font-weight="600" fill="#f0f6fc">8</text>
+<text x="774" y="257.0" font-size="11" fill="#9198a1">US$ 2,75</text>
+<rect x="774" y="273.0" width="82" height="10" rx="2" fill="#262c36"/>
+<rect x="774" y="273.0" width="73.8" height="10" rx="2" fill="#7d8590"/>
+<text x="864" y="282.5" font-size="13" font-weight="600" fill="#f0f6fc">9</text>
+<text x="774" y="297.0" font-size="11" fill="#9198a1">US$ 10,08</text>
+</svg>
